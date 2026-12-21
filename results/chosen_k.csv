@@ -1,0 +1,10 @@
+featset,label,chosen_k,val_mean_ari
+base5,Base (5),5,0.338083963086438
+full24,Full (24),5,0.30583210920429127
+abl_color,24 - color,6,0.25707441596104585
+abl_pos,24 - position,5,0.279568260597034
+abl_lab_std,24 - Lab std,6,0.3025676719682674
+abl_lbp,24 - LBP,5,0.32699503975723454
+abl_grad,24 - gradient,5,0.3097793427032686
+abl_shape,24 - shape,5,0.312109278340867
+pca95,PCA 95% of 24,5,0.30640801382342453

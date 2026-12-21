@@ -1,0 +1,2 @@
+comparison,chosen_k_pca95,chosen_k_full24,mean_ari_before,mean_ari_after,n_images,mean,ci_low,ci_high,std,components_mean,components_median,components_min,components_max,excludes_zero
+ARI(PCA 95%) - ARI(24 descriptors),5,5,0.3263744133274731,0.3257786118012106,100,-0.0005958015262625261,-0.0028729005214029133,0.0014758706509143348,0.011001958641525084,14.66,15.0,13,16,False

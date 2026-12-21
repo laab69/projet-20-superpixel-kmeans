@@ -1,0 +1,84 @@
+﻿environment recorded in C:\Users\HYPER\Desktop\project 20\results\environment.csv
+   python         3.15.3
+   platform       Windows-11-10.0.26200-SP0
+   numpy          2.5.5
+   scipy          1.18.1
+   scikit-image   0.27.0rc1
+   scikit-learn   1.10.0
+   pillow         13.0.0
+
+[tune] 100 val images x 9 feature sets x 6 values of k x 5 seeds
+       10/100 images  (211s)
+       20/100 images  (415s)
+       30/100 images  (622s)
+       40/100 images  (831s)
+       50/100 images  (1035s)
+       60/100 images  (1603s)
+       70/100 images  (1796s)
+       80/100 images  (2005s)
+       90/100 images  (2211s)
+       100/100 images  (2694s)
+[tune] k chosen on val:
+       Base (5)         k=5  (val ARI 0.3381)
+       Full (24)        k=5  (val ARI 0.3058)
+       24 - color       k=6  (val ARI 0.2571)
+       24 - position    k=5  (val ARI 0.2796)
+       24 - Lab std     k=6  (val ARI 0.3026)
+       24 - LBP         k=5  (val ARI 0.3270)
+       24 - gradient    k=5  (val ARI 0.3098)
+       24 - shape       k=5  (val ARI 0.3121)
+       PCA 95% of 24    k=5  (val ARI 0.3064)
+
+[measure] 100 test images, settings frozen, 5 seeds -- this pass happens exactly once
+          10/100 images  (53s)
+          20/100 images  (108s)
+          30/100 images  (160s)
+          40/100 images  (213s)
+          50/100 images  (266s)
+          60/100 images  (317s)
+          70/100 images  (367s)
+          80/100 images  (402s)
+          90/100 images  (430s)
+          100/100 images  (478s)
+
+==============================================================================
+HYPOTHESIS
+==============================================================================
+  ARI base5  (k=5)  = 0.3302
+  ARI full24 (k=5) = 0.3264
+  mean paired difference  = -0.0038
+  95 % bootstrap CI       = [-0.0285, +0.0210]
+  criterion: upper bound < 0.02  ->  UNDECIDED
+
+==============================================================================
+STUDY 1 -- remove one descriptor group (difference vs the full 24)
+==============================================================================
+  group removed   dims   k      ARI     diff   95 % CI
+  color             21   6   0.2709  -0.0554   [-0.0691, -0.0424] *
+  pos               22   5   0.3135  -0.0129   [-0.0208, -0.0053] *
+  lab_std           21   6   0.3238  -0.0026   [-0.0145, +0.0087]
+  grad              21   5   0.3242  -0.0022   [-0.0095, +0.0053]
+  lbp               14   5   0.3301  +0.0037   [-0.0137, +0.0213]
+  shape             21   5   0.3340  +0.0077   [+0.0030, +0.0129] *
+  * CI excludes 0
+
+==============================================================================
+STUDY 2 -- PCA at 95 % of variance
+==============================================================================
+  components kept: mean 14.66, median 15, range 13-16 of 24
+  ARI before = 0.3264   after = 0.3258
+  paired difference = -0.0006  95 % CI [-0.0029, +0.0015]
+
+[figures]
+    C:\Users\HYPER\Desktop\project 20\figures\fig1_val_tuning.png
+    C:\Users\HYPER\Desktop\project 20\figures\fig2_ablation_ci.png
+    C:\Users\HYPER\Desktop\project 20\figures\fig3a_pca_before_after.png
+    C:\Users\HYPER\Desktop\project 20\figures\fig3b_pca_components.png
+    C:\Users\HYPER\Desktop\project 20\figures\qualitative_helps_1_157032.png
+    C:\Users\HYPER\Desktop\project 20\figures\qualitative_helps_2_140006.png
+    C:\Users\HYPER\Desktop\project 20\figures\qualitative_hurts_1_17067.png
+    C:\Users\HYPER\Desktop\project 20\figures\qualitative_hurts_2_207038.png
+
+total wall time: 3175.0s
+results in C:\Users\HYPER\Desktop\project 20\results
+figures in C:\Users\HYPER\Desktop\project 20\figures

@@ -1,0 +1,2 @@
+comparison,k_full24,k_base5,mean_ari_full24,mean_ari_base5,n_images,mean,ci_low,ci_high,std,threshold,criterion,verdict
+ARI(24 descriptors) - ARI(5 descriptors),5,5,0.3263744133274731,0.33016027012197524,100,-0.0037858567945022155,-0.028539112168755917,0.02100993230712534,0.12787711824966289,0.02,ci_high < 0.02,undecided

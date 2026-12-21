@@ -1,0 +1,14 @@
+# Imposed software list: Python 3.12, NumPy, Pillow, SciPy, scikit-image, scikit-learn.
+#
+# This project was run on Python 3.15 at the user's request.  On 3.15 the only
+# scikit-image distribution available is a release candidate; every other
+# package is a stable release.  See README section 6.
+#
+# To reproduce exactly as the sheet specifies, use Python 3.12 and drop the
+# pre-release pin below (scikit-image 0.26.0 is the stable version there).
+
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.27.0rc1
+scikit-learn==1.10.0
+pillow==13.0.0

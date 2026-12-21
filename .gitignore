@@ -1,0 +1,34 @@
+# --- Data -------------------------------------------------------------------
+# BSDS500 is ~175 MB and is redistributed by Berkeley under its own terms.
+# mmproj/data.py expects it at data/BSR/BSDS500/ -- see README section 2 for the
+# download command that recreates this directory exactly.
+data/
+
+# --- Papers -----------------------------------------------------------------
+# Third-party PDFs (Giraud & Clement 2026, arXiv:2411.06478). Not ours to
+# redistribute; ANALYSE.md cites the arXiv id so anyone can fetch it.
+papers/
+
+# --- Course material ---------------------------------------------------------
+# The project sheet itself was written by the instructor.
+Projet_*.pdf
+
+# --- Environment --------------------------------------------------------------
+.venv/
+venv/
+env/
+
+# --- Python -------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- Editors / OS --------------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp

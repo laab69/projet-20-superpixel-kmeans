@@ -1,0 +1,10 @@
+# Store text with LF in the repository regardless of the checkout platform, so
+# the history does not record line-ending churn between Windows and Linux.
+* text=auto eol=lf
+
+# Binary: never touch these.
+*.png binary
+*.pdf binary
+*.tgz binary
+*.mat binary
+*.npz binary
